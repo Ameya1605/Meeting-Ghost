@@ -8,7 +8,8 @@
     "activeTab",
     "storage",
     "scripting",
-    "offscreen"
+    "offscreen",
+    "alarms"
   ],
   "host_permissions": [
     "https://meet.google.com/*",
@@ -21,5 +22,20 @@
   "action": {
     "default_popup": "index.html",
     "default_title": "Open Meeting Ghost"
-  }
+  },
+  "icons": {
+    "16": "favicon.svg",
+    "48": "favicon.svg",
+    "128": "favicon.svg"
+  },
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "processor.js"
+      ],
+      "matches": [
+        "<all_urls>"
+      ]
+    }
+  ]
 }

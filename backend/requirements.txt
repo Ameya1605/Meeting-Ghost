@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+websockets
+httpx
+sqlalchemy
+aiosqlite
+python-dotenv
+google-genai
+deepgram-sdk
+redis
